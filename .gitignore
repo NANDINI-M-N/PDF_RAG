@@ -1,0 +1,10 @@
+# Created by venv; see https://docs.python.org/3/library/venv.html
+.vscode/
+Include/
+Lib/
+Scripts/
+pyvenv.cfg
+Backend/.env
+Backend/Nandini_RESUME.pdf
+Backend/__pycache__
+
